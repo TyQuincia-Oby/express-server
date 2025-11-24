@@ -1,0 +1,148 @@
+/* ------------------------------
+   RESET / BASE
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: system-ui, sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  line-height: 1.5;
+}
+
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ------------------------------
+   ROOT VARIABLES
+--------------------------------*/
+:root {
+  --radius: 8px;
+  --shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  --primary: #4f46e5;
+  --primary-light: #6366f1;
+  --primary-dark: #4338ca;
+
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-700: #374151;
+}
+
+/* ------------------------------
+   LAYOUT UTILITIES
+--------------------------------*/
+
+/* Flex helpers */
+.flex {
+  display: flex;
+}
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Grid helper */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Container */
+.container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+/* ------------------------------
+   SPACING UTILITIES
+--------------------------------*/
+.p-1 { padding: .5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+
+.mt-1 { margin-top: .5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+
+/* ------------------------------
+   TYPOGRAPHY
+--------------------------------*/
+h1, h2, h3, h4 {
+  font-weight: 600;
+  margin-bottom: .5rem;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+button, .btn {
+  padding: .7rem 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+/* ------------------------------
+   CARDS
+--------------------------------*/
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+/* ------------------------------
+   FORMS
+--------------------------------*/
+input, select, textarea {
+  width: 100%;
+  padding: .7rem;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-light);
+}

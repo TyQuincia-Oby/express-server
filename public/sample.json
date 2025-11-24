@@ -1,0 +1,54 @@
+{
+  "jewelry": [
+    {
+      "id": 1,
+      "name": "Diamond Stud Earrings",
+      "type": "Earrings",
+      "material": "14k White Gold",
+      "gemstone": "Diamond",
+      "price_usd": 450,
+      "style": "Classic",
+      "in_stock": true
+    },
+    {
+      "id": 2,
+      "name": "Emerald Pendant Necklace",
+      "type": "Necklace",
+      "material": "18k Yellow Gold",
+      "gemstone": "Emerald",
+      "price_usd": 620,
+      "style": "Elegant",
+      "in_stock": true
+    },
+    {
+      "id": 3,
+      "name": "Silver Bangle Bracelet",
+      "type": "Bracelet",
+      "material": "Sterling Silver",
+      "gemstone": null,
+      "price_usd": 75,
+      "style": "Minimalist",
+      "in_stock": false
+    },
+    {
+      "id": 4,
+      "name": "Ruby Halo Ring",
+      "type": "Ring",
+      "material": "14k Rose Gold",
+      "gemstone": "Ruby",
+      "price_usd": 980,
+      "style": "Vintage",
+      "in_stock": true
+    },
+    {
+      "id": 5,
+      "name": "Pearl Drop Earrings",
+      "type": "Earrings",
+      "material": "Sterling Silver",
+      "gemstone": "Freshwater Pearl",
+      "price_usd": 120,
+      "style": "Romantic",
+      "in_stock": true
+    }
+  ]
+}
